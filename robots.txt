@@ -1,63 +1,72 @@
 # غيث ويب — ghaithweb.vercel.app
-# آخر تحديث: 2026-12-27
-# الزحف الكامل مسموح لمحرّكات البحث التقليدية ولأدوات الذكاء الاصطناعي (SEO / GEO / AEO).
+# آخر مراجعة: 2026-12-30
 
 User-agent: *
 Allow: /
+Disallow: /office.html
 
+# ── محرّكات البحث التقليدية ──
 User-agent: Googlebot
 Allow: /
-
-User-agent: Googlebot-Image
-Allow: /
+Disallow: /office.html
 
 User-agent: Bingbot
 Allow: /
+Disallow: /office.html
 
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-# ── محرّكات الذكاء الاصطناعي والاستشهاد ──
+# ── محرّكات الاستدلال والاستشهاد (الظهور في إجابات الذكاء الاصطناعي) ──
+# السماح بالزحف لا يضمن الظهور أو الاستشهاد.
 User-agent: OAI-SearchBot
 Allow: /
-
-User-agent: GPTBot
-Allow: /
+Disallow: /office.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /office.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /office.html
 
 User-agent: Perplexity-User
 Allow: /
-
-User-agent: ClaudeBot
-Allow: /
+Disallow: /office.html
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /office.html
 
 User-agent: Claude-User
 Allow: /
+Disallow: /office.html
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /office.html
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /office.html
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /office.html
 
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /office.html
+
+# ── بوتات التدريب ──
+User-agent: GPTBot
+Allow: /
+Disallow: /office.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /office.html
 
 User-agent: CCBot
 Allow: /
+Disallow: /office.html
 
 Sitemap: https://ghaithweb.vercel.app/sitemap.xml

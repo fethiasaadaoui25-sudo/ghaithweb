@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ghaithweb.vercel.app/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://ghaithweb.vercel.app/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://ghaithweb.vercel.app/services.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://ghaithweb.vercel.app/ecommerce.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://ghaithweb.vercel.app/content-marketing.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://ghaithweb.vercel.app/3d-menu.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://ghaithweb.vercel.app/education.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://ghaithweb.vercel.app/automation.html</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
